@@ -1,3 +1,17 @@
+# License and Attribution
+
+The MIT License below applies only to original work in this repository for which Robert Ishimura Sousa holds the rights. It does not apply to Udacity course materials or third-party datasets.
+
+## Udacity course materials
+
+The course exercises and the starter project notebook come from Udacity's Data Analyst Nanodegree. The original materials remain subject to their accompanying notices and the [Udacity Terms of Use](https://www.udacity.com/en-US/legal/terms-of-use). Udacity's Creative Commons grant applies only to materials expressly marked as covered by that grant.
+
+## Datasets
+
+The CSVs are provided with the course exercises and starter project. The applicable terms are those of each dataset's original provider. This repository does not grant redistribution rights or assert a license for any of the datasets.
+
+## Original work
+
 MIT License
 
 Copyright (c) 2026 Robert Ishimura Sousa
