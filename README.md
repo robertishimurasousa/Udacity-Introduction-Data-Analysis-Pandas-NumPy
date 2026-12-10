@@ -15,15 +15,19 @@ These Jupyter notebooks cover the data analysis process, from asking a question 
 | [Communicating Results](Communicating-Results/) | Summarize distributions, compare groups, and build plots to communicate findings. |
 | [Investigate a Dataset](Project-Investigate-Dataset/) | Apply the workflow to a dataset of your choice from the included options. |
 
+## Datasets
+
+The [dataset directory](dataset/) contains the CSV inputs shared by the lesson notebooks and the course project. Each distinct file is stored once. Exercises that export CSVs write them to `dataset/generated/`, which Git ignores.
+
 ## Course project
 
 [Investigate a Dataset](Project-Investigate-Dataset/Investigate_a_Dataset.ipynb) is Udacity's starter notebook. It includes sections for the research questions, data wrangling, exploratory analysis, and conclusions. The project is at the starter stage, with no dataset selected or findings reported.
 
 | Dataset option | Included files |
 | --- | --- |
-| FBI NICS firearm background checks and U.S. Census data | [Background checks and census CSVs](Project-Investigate-Dataset/Database_Ncis_and_Census_data/) |
-| TMDb movies | [Movie CSV](Project-Investigate-Dataset/Database_TMDb_movie_data/) |
-| Medical appointment no-shows | [Appointment CSV](Project-Investigate-Dataset/Database_No_show_appointments/) |
+| FBI NICS firearm background checks and U.S. Census data | [Background checks CSV](dataset/gun_data.csv) · [Census CSV](dataset/US_Census_Data.csv) |
+| TMDb movies | [Movie CSV](dataset/tmdb-movies.csv) |
+| Medical appointment no-shows | [Appointment CSV](dataset/noshowappointments-kagglev2-may-2016.csv) |
 
 ## Run locally
 
@@ -38,6 +42,6 @@ python -m pip install jupyterlab pandas numpy matplotlib
 python -m jupyterlab
 ```
 
-Start with [Questions for Analysis](Exploring-Inspecting-Data/questions/questions.ipynb), which reads a CSV and inspects the available columns. Open notebooks from their own folders so relative paths to the CSVs resolve. Some exercises contain blanks to complete before all cells will run. Where available, a separate solution notebook provides a worked example.
+Start with [Questions for Analysis](Exploring-Inspecting-Data/questions/questions.ipynb), which reads a CSV and inspects the available columns. JupyterLab runs each notebook from its own folder. If you use another notebook runner, set its working directory to the notebook's folder so the dataset paths resolve. Some exercises contain blanks to complete before all cells will run. Where available, a separate solution notebook provides a worked example.
 
 See the [license and attribution notice](LICENSE.md) for reuse terms and the [security policy](SECURITY.md) for private vulnerability reporting.

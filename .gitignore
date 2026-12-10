@@ -227,3 +227,6 @@ __marimo__/
 .idea/
 /.DS_Store
 /.idea/.
+
+# CSV outputs produced by the lesson notebooks
+/dataset/generated/
